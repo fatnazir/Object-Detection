@@ -1,5 +1,4 @@
-Hybrid Indoor Object Detection for Visually Challenged People
-
+Hybrid Indoor Object Detection 
 A hybrid deep learning pipeline that fuses YOLOv11 (multi-scale CNN features) with RF-DETR (transformer-based global context) for indoor object detection, wrapped in an assistive layer that turns detections into spoken, spatial guidance for visually impaired users.
 
 How it works
@@ -20,7 +19,7 @@ First run of either script/notebook will automatically download the YOLOv11 and 
 Usage
 Script — single image
 bash
-python indoor_assistant.py --image room.jpg --output annotated.jpg
+python indoor_assistant1.py --image room.jpg --output annotated.jpg
 Script — live webcam with audio guidance
 bash
 python indoor_assistant.py --webcam
@@ -29,7 +28,7 @@ Press q to quit. Use --no-audio to disable text-to-speech and just view annotate
 
 Notebook
 
-Open indoor_assistant.ipynb, set IMAGE_PATH in the "Run on a single image" cell to your photo, and run all cells top to bottom. use_audio defaults to False since most notebook environments have no speaker — set it to True if running locally with audio.
+Open indoor_assistant1.ipynb, set IMAGE_PATH in the "Run on a single image" cell to your photo, and run all cells top to bottom. use_audio defaults to False since most notebook environments have no speaker — set it to True if running locally with audio.
 
 Useful flags (script)
 Flag	Default	Meaning
